@@ -1,18 +1,18 @@
 [submodule "tests/codegen/wasi-filesystem"]
 	path = tests/codegen/wasi-filesystem
-	url = https://github.com/WebAssembly/wasi-filesystem
+	url = git@github.com:WebAssembly/wasi-filesystem.git
 [submodule "tests/codegen/wasi-http"]
 	path = tests/codegen/wasi-http
-	url = https://github.com/WebAssembly/wasi-http
+	url = git@github.com:WebAssembly/wasi-http.git
 [submodule "tests/codegen/wasi-cli"]
 	path = tests/codegen/wasi-cli
-	url = https://github.com/WebAssembly/wasi-cli
+	url = git@github.com:WebAssembly/wasi-cli.git
 [submodule "tests/codegen/wasi-io"]
 	path = tests/codegen/wasi-io
-	url = https://github.com/WebAssembly/wasi-io
+	url = git@github.com:WebAssembly/wasi-io.git
 [submodule "tests/codegen/wasi-clocks"]
 	path = tests/codegen/wasi-clocks
-	url = https://github.com/WebAssembly/wasi-clocks
+	url = git@github.com:WebAssembly/wasi-clocks.git
 [submodule "crates/go/src/pkg"]
 	path = crates/go/src/pkg
-	url = https://github.com/bytecodealliance/go-pkg
+	url = git@github.com:bytecodealliance/go-pkg.git
